@@ -1,0 +1,20 @@
+[project]
+name = "yacta"
+version = "0.0.1"
+description = "Yet Another Converter for Text to ANSI"
+readme = "README.md"
+authors = [
+    { name = "ars6502", email = "arun.r.sharma@proton.me" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pyhyphen>=4.0.4",
+    "typer>=0.24.1",
+]
+
+[project.scripts]
+yacta = "yacta:cmd.main"
+
+[build-system]
+requires = ["uv_build>=0.11.3,<0.12.0"]
+build-backend = "uv_build"
